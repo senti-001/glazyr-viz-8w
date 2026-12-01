@@ -1,4 +1,4 @@
-﻿# Glazyr
+# Glazyr
 
 > Glazyr is free, local-first browser perception infrastructure for AI agents. A patched Chromium browser writes the page's semantic state into shared memory; an MCP server serves that state to agents at a fraction of the token cost of CDP or Playwright, with real layout coordinates for actions.
 
