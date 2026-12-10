@@ -6,20 +6,18 @@ export const buildLogEntries = [
   {
     date: "2026-11-21",
     title: "The comparison benchmark",
-    badge: "Benchmark Complete",
-    badgeColor: "bg-emerald-500/10 text-emerald-500 border-emerald-500/20",
+    badge: "Superseded — Dec 2026",
+    badgeColor: "bg-amber-500/10 text-amber-500 border-amber-500/20",
     metrics: [
-      { label: "Glazyr 3-Task Total", value: "8,775 tokens" },
-      { label: "Raw CDP Total", value: "114,737 tokens" },
-      { label: "Playwright MCP", value: "130,993 tokens" },
+      { label: "Status", value: "Superseded by Mieruka" },
     ],
     content: (
       <>
         <p className="text-muted-foreground leading-relaxed mb-3">
-          Same three tasks, four stacks: Glazyr <strong>8,775 tokens</strong> total vs raw CDP <strong>114,737</strong>, Playwright MCP <strong>130,993</strong>, text extraction <strong>13,400</strong> — 13× fewer than CDP, 15× fewer than Playwright MCP.
+          <strong className="text-foreground">Correction (Dec 2026):</strong> this early three-task comparison was superseded by the Mieruka benchmark suite, which re-measured the same ground end-to-end with published receipts: Glazyr <strong>52,790 tokens</strong> vs Playwright MCP <strong>312,403</strong> vs raw CDP <strong>3,885,586</strong> across four tasks. The original figures from this entry are retired and no longer published.
         </p>
         <p className="text-muted-foreground leading-relaxed">
-          Extraction still wins pure article reading by a hair (6,804 vs 7,108 tokens); it can&apos;t click.
+          Full runs and receipts: mieruka-online.vercel.app and github.com/mcpmessenger/mieruka.
         </p>
       </>
     ),
@@ -31,7 +29,7 @@ export const buildLogEntries = [
     badgeColor: "bg-emerald-500/10 text-emerald-500 border-emerald-500/20",
     metrics: [
       { label: "Wikipedia Summary", value: "245 tokens" },
-      { label: "Wikipedia Research", value: "28–30K → 7,108 tokens" },
+      { label: "Wikipedia Research", value: "Summary-first reads" },
       { label: "Find-a-Fact Flow", value: "18,451 → 371 tokens" },
     ],
     content: (
@@ -40,7 +38,7 @@ export const buildLogEntries = [
           Navigate now returns a map (URL, counts, heading outline — <strong className="text-foreground">245 tokens on Wikipedia</strong>) instead of the territory; repeated rows collapse behind one line; click/type acks carry their asserted result inline.
         </p>
         <p className="text-muted-foreground leading-relaxed">
-          Dogfood baselines beaten on every flow: Wikipedia research 28–30K &rarr; 7,108 tokens; find-a-fact 18,451 &rarr; 371 tokens.
+          Dogfood baselines beaten on every flow: find-a-fact 18,451 &rarr; 371 tokens.
         </p>
       </>
     ),

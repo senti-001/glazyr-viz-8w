@@ -139,8 +139,8 @@ export function McpSection() {
                   <p className="text-muted-foreground leading-relaxed">
                     If a page has not changed, Glazyr answers with a short &ldquo;nothing new&rdquo; note
                     instead of the full page again. And when your agent clicks or types, the result
-                    comes back in the same breath — no extra read needed. That is how a Wikipedia
-                    research task drops from 28–30K tokens to 7,108.
+                    comes back in the same breath — no extra read needed. Repeat views of a page
+                    stay cheap.
                   </p>
                 </div>
               </div>

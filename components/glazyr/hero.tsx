@@ -3,6 +3,9 @@
 import Image from "next/image"
 import { Zap } from "lucide-react"
 
+const MIERUKA = "https://mieruka-online.vercel.app"
+const RECEIPTS = "https://github.com/mcpmessenger/mieruka"
+
 export function Hero() {
     return (
         <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
@@ -15,16 +18,7 @@ export function Hero() {
             </div>
 
             <div className="relative z-10 mx-auto max-w-7xl px-6 text-center">
-                {/* Status Badge */}
-                <div className="inline-flex items-center gap-2 border border-primary/20 bg-primary/5 px-4 py-1.5 mb-8 slb-panel" style={{ boxShadow: 'none' }}>
-                    <span className="relative flex h-2 w-2">
-                        <span className="absolute inline-flex h-full w-full animate-ping bg-primary opacity-75" style={{ borderRadius: '50%' }} />
-                        <span className="relative inline-flex h-2 w-2 bg-primary" style={{ borderRadius: '50%' }} />
-                    </span>
-                    <span className="slb-label text-primary">System Online</span>
-                </div>
-
-                {/* Logo Orb */}
+                {/* Logo Orb — existing emblem, unchanged */}
                 <div className="flex justify-center mb-10">
                     <div className="relative">
                         <div className="absolute inset-0 animate-pulse-ring bg-primary/10 scale-150 rounded-full" />
@@ -40,17 +34,15 @@ export function Hero() {
                 </div>
 
                 {/* Headline */}
-                <h1 className="slb-header text-2xl sm:text-3xl md:text-4xl tracking-tight text-foreground leading-tight text-balance mb-6">
-                    Same web.
-                    <br />
-                    <span className="text-primary text-3xl md:text-5xl text-balance">98.6% fewer tokens.</span>
+                <h1 className="slb-header text-4xl sm:text-5xl md:text-6xl tracking-tight text-foreground leading-tight text-balance mb-6">
+                    Your agent reads the short version of the web.
                 </h1>
 
                 {/* Subline */}
                 <p className="mx-auto max-w-3xl text-lg md:text-xl text-muted-foreground leading-relaxed mb-10 text-pretty">
                     Glazyr is a free add-on for your AI agent. Instead of swallowing whole web pages,
-                    your agent reads the short version — and still clicks, types, and scrolls like
-                    normal. Web work finishes faster, and your token bill shrinks with it.
+                    your agent reads a compact outline of each page — and still clicks, types, and
+                    scrolls like normal. Measured, not promised: the receipts are public.
                 </p>
 
                 {/* CTA */}
@@ -70,17 +62,20 @@ export function Hero() {
                     </p>
                 </div>
 
-                {/* Metric Strip */}
+                {/* Metric Strip — Mieruka-measured, every figure linked to its source */}
                 <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
                     {[
                         { value: "52,790", label: "Tokens — Glazyr, 4 web tasks" },
+                        { value: "312,403", label: "Tokens — Playwright MCP, same tasks" },
                         { value: "3,885,586", label: "Tokens — raw CDP, same tasks" },
-                        { value: "74×", label: "Fewer tokens vs CDP (measured)" },
-                        { value: "$0", label: "Free · Runs on your machine" },
+                        { value: "5.9× / 74×", label: "Fewer tokens (measured)" },
                     ].map((stat) => (
-                        <div
+                        <a
                             key={stat.label}
-                            className="slb-panel px-4 py-5 text-center transition-all hover:border-primary"
+                            href={MIERUKA}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="slb-panel px-4 py-5 text-center transition-all hover:border-primary block"
                         >
                             <div className="text-xl sm:text-2xl font-bold text-primary mb-1 font-mono">
                                 {stat.value}
@@ -88,9 +83,15 @@ export function Hero() {
                             <div className="slb-label">
                                 {stat.label}
                             </div>
-                        </div>
+                        </a>
                     ))}
                 </div>
+                <p className="mt-4 text-xs text-muted-foreground">
+                    Measured by{" "}
+                    <a href={MIERUKA} target="_blank" rel="noopener noreferrer" className="underline hover:text-primary">Mieruka</a>
+                    {" "}— the same real browser tasks driven end-to-end through each stack.{" "}
+                    <a href={RECEIPTS} target="_blank" rel="noopener noreferrer" className="underline hover:text-primary">Runs, receipts and method</a>.
+                </p>
             </div>
         </section>
     )

@@ -5,14 +5,13 @@ import Link from "next/link"
 
 const footerLinks = [
   {
-    heading: "Platform",
+    heading: "Glazyr",
     links: [
-      { label: "Home", href: "/" },
-      { label: "Technology", href: "/technology" },
-      { label: "Benchmarks", href: "/benchmarks" },
-      { label: "Build Log", href: "/build-log" },
-      { label: "MCP Setup", href: "/mcp-setup" },
       { label: "GitHub", href: "https://github.com/mcpmessenger/glazyr-mcp" },
+      { label: "npm — @glazyr/mcp", href: "https://www.npmjs.com/package/@glazyr/mcp" },
+      { label: "MCP Registry", href: "https://registry.modelcontextprotocol.io" },
+      { label: "Mieruka (benchmarks)", href: "https://mieruka-online.vercel.app" },
+      { label: "Engineering log", href: "/log" },
     ],
   },
   {
@@ -39,12 +38,15 @@ export function Footer() {
                 height={32}
                 className="rounded-full"
               />
-              <span className="slb-header text-base text-foreground">
-                Glazyr
+              <span className="flex flex-col leading-none">
+                <span className="font-display text-xl tracking-wide text-foreground">ГЛАЗЫР</span>
+                <span className="text-[0.55rem] font-semibold uppercase tracking-[0.35em] text-muted-foreground mt-0.5">
+                  Glazyr
+                </span>
               </span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              zero-copy browser perception infrastructure: page state served from shared memory, curated for token cost, exposed to agents over MCP. Local-first, in active development — see the <Link href="/build-log" className="underline hover:text-primary">build log</Link>.
+              Browser perception for AI agents: page state served from shared memory, curated for token cost, exposed to agents over MCP. Local-first, in active development — see the <Link href="/log" className="underline hover:text-primary">engineering log</Link>.
             </p>
           </div>
 
@@ -68,6 +70,14 @@ export function Footer() {
               </ul>
             </div>
           ))}
+        </div>
+
+        {/* Family strip — the -yr family, display only */}
+        <div className="mb-8 text-center">
+          <p className="font-display text-xl sm:text-2xl tracking-wide text-muted-foreground">
+            Глазыр · Лицыр · Рукыр
+          </p>
+          <p className="slb-label mt-2">Eye · Face · Hand</p>
         </div>
 
         {/* Bottom Bar */}

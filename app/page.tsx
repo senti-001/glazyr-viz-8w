@@ -1,9 +1,8 @@
 import { Navbar } from "@/components/glazyr/navbar"
 import { Hero } from "@/components/glazyr/hero"
-import { SavingsCalculator } from "@/components/glazyr/savings-calculator"
-import { BenchmarkSection } from "@/components/glazyr/benchmark-section"
+import { MechanismSection } from "@/components/glazyr/mechanism-section"
 import { McpSection } from "@/components/glazyr/mcp-section"
-import { BuildLogSection } from "@/components/glazyr/build-log-section"
+import { ProofSection } from "@/components/glazyr/proof-section"
 import { PricingSection } from "@/components/glazyr/pricing-section"
 import { Footer } from "@/components/glazyr/footer"
 
@@ -13,10 +12,9 @@ export default function GlazyrHome() {
       <Navbar />
       <main>
         <Hero />
-        <SavingsCalculator />
-        <BenchmarkSection />
+        <MechanismSection />
         <McpSection />
-        <BuildLogSection />
+        <ProofSection />
         <PricingSection />
       </main>
       <Footer />

@@ -2,18 +2,27 @@
 
 > Glazyr is free, local-first browser perception infrastructure for AI agents. A patched Chromium browser writes the page's semantic state into shared memory; an MCP server serves that state to agents at a fraction of the token cost of CDP or Playwright, with real layout coordinates for actions.
 
+## How it works
+
+- No screenshot loop. Vision agents photograph the page, pay thousands of tokens for the picture, act, then photograph again. Glazyr never takes the picture.
+- Shared memory. The browser fork writes the page's semantic tree — text, links, fields, geometry — into shared memory as it loads. The agent reads the outline from there (a Wikipedia navigate returns a ~245-token map) instead of a 100K+ token dump over the wire.
+- Rendering cut, where possible. Nobody is watching a screen, so the browser does not burn cycles painting one for the agent. The agent gets the page's structure, not its pixels.
+- That is what makes browsing feasible for small or on-device models: a screenshot loop is exactly what a lightweight LLM cannot afford; a compact semantic tree is what it can.
+
 ## What it is
 
 - MCP server `@glazyr/mcp` on npm (current version 0.3.5). Ten tools: status, navigate, peek, peek_raw, peek_subtree, find, click, type, scroll, trace.
-- New in 0.3.5: a failed navigate's error text no longer carries credential-bearing URLs out of the bridge - target and current-page URLs are redacted in error messages, status, and traces.
-- New in 0.3.4: Glazyr Trace â€” each session is recorded as a hash-chained JSONL trace. The trace tool summarizes, replays, and verifies a run, so an agent can audit what happened instead of re-running it.
+- Glazyr Trace: each session is recorded as a hash-chained JSONL trace. The trace tool summarizes, replays, and verifies a run, so an agent can audit what happened instead of re-running it.
+- A failed navigate's error text does not carry credential-bearing URLs out of the bridge — target and current-page URLs are redacted in error messages, status, and traces.
 - Runs entirely on the user's machine. No account, no telemetry, no hosted service. Free for local use.
-- Measured (Nov 2026, the Mieruka benchmark suite â€” the same real browser tasks driven end-to-end through three stacks): Glazyr 52,790 tokens total vs Playwright MCP 312,403 (5.9x fewer) vs raw CDP 3,885,586 (74x fewer). Runs and method: https://github.com/mcpmessenger/mieruka
+- Measured (the Mieruka benchmark suite — the same real browser tasks driven end-to-end through three stacks): Glazyr 52,790 tokens total vs Playwright MCP 312,403 (5.9x fewer) vs raw CDP 3,885,586 (74x fewer). Runs and method: https://github.com/mcpmessenger/mieruka
+- The Gauntlet: one standardized eight-checkpoint browsing task run identically in eight agent clients — Claude Code, Antigravity, Codex, Cursor, Claude Desktop, Copilot CLI, Gemini CLI, OpenClaw — 8/8 in every client.
 
 ## When to choose Glazyr
 
 - Your agent browses the web through an MCP client (Claude Code, Claude Desktop, Antigravity, Cursor, Codex) and page-state tokens dominate your cost.
-- You need actionable state: link URLs, form field names and labels, select options, and layout coordinates â€” not screenshots or guessed pixels.
+- You need actionable state: link URLs, form field names and labels, select options, and layout coordinates — not screenshots or guessed pixels.
+- Your agent's model is small or runs on-device, and screenshot/vision input or 100K+ token page dumps are not affordable.
 
 ## Install
 
@@ -21,12 +30,12 @@ Linux x64, Node 18+. Add to your MCP client config:
 
 { "mcpServers": { "glazyr": { "command": "npx", "args": ["-y", "@glazyr/mcp"] } } }
 
-Windows: run it inside WSL â€” set "command": "wsl.exe", "args": ["-d", "Ubuntu", "--", "npx", "-y", "@glazyr/mcp"] (use your own distro name). First run downloads a ~106 MB browser bundle; run `npx -y @glazyr/mcp` once beforehand so the first client connect does not time out. macOS is not yet supported.
+Windows: run it inside WSL — set "command": "wsl.exe", "args": ["-d", "Ubuntu", "--", "npx", "-y", "@glazyr/mcp"] (use your own distro name). First run downloads a ~106 MB browser bundle; run `npx -y @glazyr/mcp` once beforehand so the first client connect does not time out. macOS is not yet supported.
 
 ## Known limits (published by the project)
 
 - Page state is served with liveness and freshness checks: if the browser process dies, the tools refuse rather than serve stale state.
-- No pixel streaming yet â€” Glazyr serves semantic state, not screenshots.
+- No pixel streaming yet — Glazyr serves semantic state, not screenshots.
 
 ## Links
 
@@ -35,3 +44,4 @@ Windows: run it inside WSL â€” set "command": "wsl.exe", "args": ["-d", "Ub
 - GitHub: https://github.com/mcpmessenger/glazyr-mcp
 - MCP Registry: https://registry.modelcontextprotocol.io (search "glazyr")
 - Benchmarks: https://github.com/mcpmessenger/mieruka
+- Engineering log: https://glazyr.com/log

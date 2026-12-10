@@ -1,10 +1,12 @@
 import type { Metadata, Viewport } from 'next'
-import { Geist, Geist_Mono } from 'next/font/google'
+import { Russo_One, Inter, Geist_Mono } from 'next/font/google'
 
 import './globals.css'
 
-const _geist = Geist({ subsets: ["latin"] });
-const _geistMono = Geist_Mono({ subsets: ["latin"] });
+// Display face: Russo One (Will's pick, Dec 10, 2026) — Anton was the first choice but ships no Cyrillic glyphs, so it cannot render the ГЛАЗЫР lockup.
+const display = Russo_One({ subsets: ["latin", "cyrillic"], weight: "400", variable: "--font-russo" });
+const inter = Inter({ subsets: ["latin", "cyrillic"], variable: "--font-inter" });
+const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono" });
 
 import { JsonLd } from '@/components/json-ld'
 
@@ -123,7 +125,7 @@ export default function RootLayout({
                     </>
                 )}
             </head>
-            <body className="font-sans antialiased min-h-screen bg-background text-foreground">
+            <body className={`${display.variable} ${inter.variable} ${geistMono.variable} font-sans antialiased min-h-screen bg-background text-foreground`}>
                 <JsonLd />
                 {children}
             </body>
