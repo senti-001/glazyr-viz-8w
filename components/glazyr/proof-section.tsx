@@ -3,7 +3,6 @@ import { BarChart3, Trophy, Eye } from "lucide-react"
 const MIERUKA = "https://mieruka-online.vercel.app"
 const SCOREBOARD = "https://mieruka-online.vercel.app/agent-suite"
 const RECEIPTS = "https://github.com/mcpmessenger/mieruka"
-const LITSYR = "https://litsyr.vercel.app"
 
 const gauntletClients = [
   "Claude Code",
@@ -106,18 +105,12 @@ export function ProofSection() {
           <div className="flex items-start gap-3">
             <Eye className="w-5 h-5 text-primary shrink-0 mt-0.5" />
             <div className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
-              <p className="font-display text-lg tracking-wide text-foreground mb-2">
-                Глазыр · Лицыр · Рукыр
-              </p>
               <p>
                 <strong className="text-foreground">Living proof: Nadia.</strong>{" "}
                 Nadia is the Litsyr agent — a personal assistant with a face and a voice
                 who browses exclusively through Glazyr, works under approval gates, and
                 issues a receipt for everything she does. She is an agent browsing the
-                semantic way, in the open.{" "}
-                <a href={LITSYR} target="_blank" rel="noopener noreferrer" className="font-mono font-bold text-primary underline hover:text-primary/80 transition-colors">
-                  litsyr.vercel.app
-                </a>
+                semantic way, in the open.
               </p>
             </div>
           </div>

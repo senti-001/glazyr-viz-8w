@@ -72,14 +72,6 @@ export function Footer() {
           ))}
         </div>
 
-        {/* Family strip — the -yr family, display only */}
-        <div className="mb-8 text-center">
-          <p className="font-display text-xl sm:text-2xl tracking-wide text-muted-foreground">
-            Глазыр · Лицыр · Рукыр
-          </p>
-          <p className="slb-label mt-2">Eye · Face · Hand</p>
-        </div>
-
         {/* Bottom Bar */}
         <div className="slb-panel p-4 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs text-muted-foreground">
