@@ -11,7 +11,7 @@
 
 ## What it is
 
-- MCP server `@glazyr/mcp` on npm (current version 0.3.5). Ten tools: status, navigate, peek, peek_raw, peek_subtree, find, click, type, scroll, trace.
+- MCP server `@glazyr/mcp` on npm (current version 0.3.6). Ten tools: status, navigate, peek, peek_raw, peek_subtree, find, click, type, scroll, trace.
 - Glazyr Trace: each session is recorded as a hash-chained JSONL trace. The trace tool summarizes, replays, and verifies a run, so an agent can audit what happened instead of re-running it.
 - A failed navigate's error text does not carry credential-bearing URLs out of the bridge — target and current-page URLs are redacted in error messages, status, and traces.
 - Runs entirely on the user's machine. No account, no telemetry, no hosted service. Free for local use.
