@@ -69,14 +69,8 @@ export const metadata: Metadata = {
             'max-snippet': -1,
         },
     },
-    icons: {
-        icon: [
-            { url: '/favicon.png' },
-            { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
-            { url: '/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
-        ],
-        apple: '/apple-icon.png',
-    },
+    // Icons come from the app/icon.png + app/apple-icon.png file conventions
+    // (the Glazyr emblem) — Next injects the links automatically.
 }
 
 export const viewport: Viewport = {

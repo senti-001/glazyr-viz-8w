@@ -18,11 +18,11 @@ export function PricingSection() {
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                     <a
-                        href="mailto:will@glazyr.com"
+                        href="mailto:hello@glazyr.com"
                         className="slb-btn slb-btn-primary px-8 py-4 text-base font-bold inline-flex items-center gap-3 group"
                     >
                         <Mail className="h-5 w-5" />
-                        <span>will@glazyr.com</span>
+                        <span>hello@glazyr.com</span>
                     </a>
                 </div>
             </div>
