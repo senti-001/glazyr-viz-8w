@@ -301,13 +301,13 @@ export default function BenchmarksPage() {
                         <div className="slb-panel p-8 border border-border/80 space-y-4 text-sm text-muted-foreground leading-relaxed">
                             <ul className="list-disc pl-5 space-y-2">
                                 <li>
-                                    Each benchmark is run <strong>[FILL: N]</strong> times following <strong>[FILL: warm-up count]</strong> warm-up cycles to allow JIT stabilization and cache warming.
+                                    Benchmark A is a single run of <strong>2,000 consecutive back-to-back reads</strong> of the live frame header by an external process against the 32MB shared-memory region. The figures reported for it are the distribution of that full run.
                                 </li>
                                 <li>
-                                    Reported figures represent the <strong>[FILL: median / p95]</strong> latency distribution across valid runs.
+                                    Reported figures are <strong>medians (p50)</strong> across the measured runs. Where the spread matters it is published next to the median — Benchmark A reports <strong>0.8µs (p50) and 1.2µs (p95)</strong> from the same 2,000 reads.
                                 </li>
                                 <li>
-                                    Timing triggers begin at <strong>[FILL: exact start event]</strong> and conclude upon <strong>[FILL: exact end event]</strong>, measured via <strong>[FILL: performance.now() / internal profiler]</strong>.
+                                    The Benchmark A timer brackets <strong>the external read itself</strong>: it starts when the reader process issues its read of the frame header (magic, dimensions, stride, timestamp) in the shared-memory region and stops when those fields are in the reader&apos;s hands. Rendering, serialization, and transport sit outside the bracket by construction — the state is already in memory, which is the point of the measurement.
                                 </li>
                                 <li>
                                     Both test subjects are evaluated sequentially on identical hardware, state, and runtime session back-to-back.
