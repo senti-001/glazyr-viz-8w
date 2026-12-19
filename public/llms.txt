@@ -5,9 +5,9 @@
 ## How it works
 
 - No screenshot loop. Vision agents photograph the page, pay thousands of tokens for the picture, act, then photograph again. Glazyr never takes the picture.
-- Shared memory. The browser fork writes the page's semantic tree — text, links, fields, geometry — into shared memory as it loads. The agent reads the outline from there (a Wikipedia navigate returns a ~245-token map) instead of a 100K+ token dump over the wire.
-- Rendering cut, where possible. Nobody is watching a screen, so the browser does not burn cycles painting one for the agent. The agent gets the page's structure, not its pixels.
-- That is what makes browsing feasible for small or on-device models: a screenshot loop is exactly what a lightweight LLM cannot afford; a compact semantic tree is what it can.
+- The page, from memory. The browser fork writes the page's semantic tree — text, links, fields, geometry — into shared memory as it loads. The agent reads the page itself from there (a Wikipedia navigate returns a ~245-token map) instead of a 100K+ token dump over the wire.
+- Nothing to paint. Nobody is watching a screen, so the browser does not burn cycles painting one for the agent. The agent gets the page's structure, not its pixels.
+- That is what makes browsing feasible for small or on-device models: a screenshot loop is exactly what a lightweight LLM cannot afford; the page's structure is what it can.
 
 ## What it is
 

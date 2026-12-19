@@ -5,9 +5,9 @@ import { Cpu, Terminal, CheckCircle2, ShieldCheck, Compass, MonitorX } from "luc
 export function McpSection() {
   const tools = [
     { name: "glazyr_status()", desc: "Is the browser up? What is it looking at?" },
-    { name: "glazyr_navigate(url)", desc: "Open a page; get the outline first (245 tokens on Wikipedia)" },
-    { name: "glazyr_peek(level)", desc: "Read the page the short way (~13–14K tokens, not 100K+)" },
-    { name: "glazyr_peek_raw()", desc: "The whole page, unfiltered — for when the short way is not enough" },
+    { name: "glazyr_navigate(url)", desc: "Open a page; get the page's structure first (245 tokens on Wikipedia)" },
+    { name: "glazyr_peek(level)", desc: "Read the page as structure (~13–14K tokens, not 100K+)" },
+    { name: "glazyr_peek_raw()", desc: "The whole page, unfiltered — every node, when you want more than the structure view" },
     { name: "glazyr_peek_subtree(id)", desc: "Zoom into one part of the page" },
     { name: "glazyr_find(query)", desc: "Find things on the page" },
     { name: "glazyr_click(node_id)", desc: "Click buttons and links" },

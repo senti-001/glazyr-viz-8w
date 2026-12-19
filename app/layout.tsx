@@ -13,7 +13,7 @@ import { JsonLd } from '@/components/json-ld'
 export const metadata: Metadata = {
     metadataBase: new URL('https://glazyr.com'),
     title: {
-        default: 'Glazyr - Zero-Copy Perception Infrastructure',
+        default: 'Glazyr — the browser built for AI',
         template: '%s | Glazyr',
     },
     description: 'Free, local-first browser perception for AI agents: page state served from shared memory, curated for token cost, exposed over MCP. No account, no telemetry — installs on your own machine via npm.',
@@ -40,20 +40,20 @@ export const metadata: Metadata = {
         locale: 'en_US',
         url: 'https://glazyr.com',
         siteName: 'Glazyr',
-        title: 'Glazyr - Zero-Copy Perception Infrastructure',
+        title: 'Glazyr — the browser built for AI',
         description: 'zero-copy browser perception infrastructure: page state served from shared memory, deterministic coordinates from the layout engine itself.',
         images: [
             {
                 url: '/opengraph-image',
                 width: 1200,
                 height: 630,
-                alt: 'Glazyr - Zero-Copy Perception Infrastructure',
+                alt: 'Glazyr — the browser built for AI',
             },
         ],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Glazyr - Zero-Copy Perception Infrastructure',
+        title: 'Glazyr — the browser built for AI',
         description: 'zero-copy browser perception infrastructure: page state served from shared memory, deterministic coordinates from the layout engine itself.',
         images: ['/opengraph-image'],
         creator: '@glazyr',

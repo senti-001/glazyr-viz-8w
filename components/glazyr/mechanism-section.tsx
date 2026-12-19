@@ -8,12 +8,12 @@ const beats = [
   },
   {
     icon: MemoryStick,
-    title: "Shared memory",
-    body: "The browser fork writes the page's semantic tree — text, links, fields, geometry — into shared memory as it loads. The agent reads the outline from there (a Wikipedia navigate returns a ~245-token map) instead of a 100K+ token dump over the wire.",
+    title: "The page, from memory",
+    body: "The browser fork writes the page's semantic tree — text, links, fields, geometry — into shared memory as it loads. The agent reads the page itself from there (a Wikipedia navigate returns a ~245-token map) instead of a 100K+ token dump over the wire.",
   },
   {
     icon: Scissors,
-    title: "Rendering cut, where possible",
+    title: "Nothing to paint",
     body: "Nobody is watching a screen, so the browser does not burn cycles painting one for the agent. The agent gets the page's structure, not its pixels.",
   },
 ]
@@ -43,7 +43,7 @@ export function MechanismSection() {
 
         <p className="text-center text-base sm:text-lg text-foreground max-w-3xl mx-auto leading-relaxed">
           A screenshot loop is exactly what a small or on-device model cannot afford.
-          A compact semantic tree is what it can. Glazyr is the browser for when a robot
+          The page&apos;s structure is what it can. Glazyr is the browser for when a robot
           or a lightweight LLM needs one.
         </p>
       </div>

@@ -35,7 +35,7 @@ export const buildLogEntries = [
     content: (
       <>
         <p className="text-muted-foreground leading-relaxed mb-3">
-          Navigate now returns a map (URL, counts, heading outline — <strong className="text-foreground">245 tokens on Wikipedia</strong>) instead of the territory; repeated rows collapse behind one line; click/type acks carry their asserted result inline.
+          Navigate now returns a map (URL, counts, heading structure — <strong className="text-foreground">245 tokens on Wikipedia</strong>) instead of the territory; repeated rows collapse behind one line; click/type acks carry their asserted result inline.
         </p>
         <p className="text-muted-foreground leading-relaxed">
           Dogfood baselines beaten on every flow: find-a-fact 18,451 &rarr; 371 tokens.

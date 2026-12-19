@@ -35,14 +35,15 @@ export function Hero() {
 
                 {/* Headline */}
                 <h1 className="slb-header text-4xl sm:text-5xl md:text-6xl tracking-tight text-foreground leading-tight text-balance mb-6">
-                    Your agent reads the short version of the web.
+                    Computers don&apos;t have eyes.
                 </h1>
 
                 {/* Subline */}
                 <p className="mx-auto max-w-3xl text-lg md:text-xl text-muted-foreground leading-relaxed mb-10 text-pretty">
-                    Glazyr is a free add-on for your AI agent. Instead of swallowing whole web pages,
-                    your agent reads a compact outline of each page — and still clicks, types, and
-                    scrolls like normal. Measured, not promised: the receipts are public.
+                    So why is your agent browsing by screenshot? Glazyr is a browser built for AI.
+                    It never renders the page — it hands your agent the page itself: structured,
+                    readable, and still clickable, typeable, scrollable, for a fraction of the
+                    tokens. Measured, not promised: the receipts are public.
                 </p>
 
                 {/* CTA */}
