@@ -17,7 +17,7 @@
       "context": null,
       "file": "results/board-1.md",
       "url": "https://github.com/mcpmessenger/glazyr-lab/blob/main/results/board-1.md",
-      "sha256": "86b9a14b326e04c218ad4f741d9b2bc2d22fcbf56e408f4e3d790f100b3adad6",
+      "sha256": "239e7de31fcdb6f945d0dbbcfae100fa95a36a820c3dc7e86a8d6d1c3e4f8843",
       "missing": false,
       "title": "Board #1 — the OpenRouter top 10, four fixtures, three stacks",
       "disclosure": [
@@ -227,6 +227,10 @@
           "heading": "Medians, tokens per correctly completed task",
           "blocks": [
             {
+              "type": "paragraph",
+              "text": "Harnesses are ordered by mean Glazyr tokens across the four fixtures, cheapest first."
+            },
+            {
               "type": "subheading",
               "text": "Fixture A — Hacker News top story"
             },
@@ -265,55 +269,19 @@
                 ],
                 [
                   {
-                    "text": "Codex",
+                    "text": "Hermes Agent",
                     "flag": null
                   },
                   {
-                    "text": "90,900",
+                    "text": "65,226",
                     "flag": null
                   },
                   {
-                    "text": "81,451",
+                    "text": "324,796 (1/3)",
                     "flag": null
                   },
                   {
-                    "text": "not runnable †",
-                    "flag": null
-                  }
-                ],
-                [
-                  {
-                    "text": "Kilo Code",
-                    "flag": null
-                  },
-                  {
-                    "text": "147,396",
-                    "flag": null
-                  },
-                  {
-                    "text": "362,046 (2/3)",
-                    "flag": null
-                  },
-                  {
-                    "text": "138,202",
-                    "flag": null
-                  }
-                ],
-                [
-                  {
-                    "text": "Claude Code",
-                    "flag": null
-                  },
-                  {
-                    "text": "103,327",
-                    "flag": null
-                  },
-                  {
-                    "text": "264,075",
-                    "flag": null
-                  },
-                  {
-                    "text": "56,271 (1/3)",
+                    "text": "54,756",
                     "flag": null
                   }
                 ],
@@ -337,19 +305,55 @@
                 ],
                 [
                   {
-                    "text": "Hermes Agent",
+                    "text": "Codex",
                     "flag": null
                   },
                   {
-                    "text": "65,226",
+                    "text": "90,900",
                     "flag": null
                   },
                   {
-                    "text": "324,796 (1/3)",
+                    "text": "81,451",
                     "flag": null
                   },
                   {
-                    "text": "54,756",
+                    "text": "not runnable †",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Claude Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "103,327",
+                    "flag": null
+                  },
+                  {
+                    "text": "264,075",
+                    "flag": null
+                  },
+                  {
+                    "text": "56,271 (1/3)",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Kilo Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "147,396",
+                    "flag": null
+                  },
+                  {
+                    "text": "362,046 (2/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "138,202",
                     "flag": null
                   }
                 ]
@@ -394,55 +398,19 @@
                 ],
                 [
                   {
-                    "text": "Codex",
+                    "text": "Hermes Agent",
                     "flag": null
                   },
                   {
-                    "text": "41,491",
+                    "text": "21,092 (2/3)",
                     "flag": null
                   },
                   {
-                    "text": "125,196",
+                    "text": "321,566",
                     "flag": null
                   },
                   {
-                    "text": "not runnable †",
-                    "flag": null
-                  }
-                ],
-                [
-                  {
-                    "text": "Kilo Code",
-                    "flag": null
-                  },
-                  {
-                    "text": "37,127",
-                    "flag": null
-                  },
-                  {
-                    "text": "145,708",
-                    "flag": null
-                  },
-                  {
-                    "text": "47,367",
-                    "flag": null
-                  }
-                ],
-                [
-                  {
-                    "text": "Claude Code",
-                    "flag": null
-                  },
-                  {
-                    "text": "61,706",
-                    "flag": null
-                  },
-                  {
-                    "text": "149,520 (2/3)",
-                    "flag": null
-                  },
-                  {
-                    "text": "42,289",
+                    "text": "28,685",
                     "flag": null
                   }
                 ],
@@ -466,19 +434,55 @@
                 ],
                 [
                   {
-                    "text": "Hermes Agent",
+                    "text": "Codex",
                     "flag": null
                   },
                   {
-                    "text": "21,092 (2/3)",
+                    "text": "41,491",
                     "flag": null
                   },
                   {
-                    "text": "321,566",
+                    "text": "125,196",
                     "flag": null
                   },
                   {
-                    "text": "28,685",
+                    "text": "not runnable †",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Claude Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "61,706",
+                    "flag": null
+                  },
+                  {
+                    "text": "149,520 (2/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "42,289",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Kilo Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "37,127",
+                    "flag": null
+                  },
+                  {
+                    "text": "145,708",
+                    "flag": null
+                  },
+                  {
+                    "text": "47,367",
                     "flag": null
                   }
                 ]
@@ -523,55 +527,19 @@
                 ],
                 [
                   {
-                    "text": "Codex",
+                    "text": "Hermes Agent",
                     "flag": null
                   },
                   {
-                    "text": "85,567",
+                    "text": "no valid runs ‡",
                     "flag": null
                   },
                   {
-                    "text": "113,424",
+                    "text": "no valid runs ‡",
                     "flag": null
                   },
                   {
-                    "text": "not runnable †",
-                    "flag": null
-                  }
-                ],
-                [
-                  {
-                    "text": "Kilo Code",
-                    "flag": null
-                  },
-                  {
-                    "text": "198,638",
-                    "flag": null
-                  },
-                  {
-                    "text": "177,798",
-                    "flag": null
-                  },
-                  {
-                    "text": "76,062 (2/3)",
-                    "flag": null
-                  }
-                ],
-                [
-                  {
-                    "text": "Claude Code",
-                    "flag": null
-                  },
-                  {
-                    "text": "107,412 (2/3)",
-                    "flag": null
-                  },
-                  {
-                    "text": "292,829",
-                    "flag": null
-                  },
-                  {
-                    "text": "56,911 (2/3)",
+                    "text": "119,038 (2/3)",
                     "flag": null
                   }
                 ],
@@ -595,19 +563,55 @@
                 ],
                 [
                   {
-                    "text": "Hermes Agent",
+                    "text": "Codex",
                     "flag": null
                   },
                   {
-                    "text": "no valid runs ‡",
+                    "text": "85,567",
                     "flag": null
                   },
                   {
-                    "text": "no valid runs ‡",
+                    "text": "113,424",
                     "flag": null
                   },
                   {
-                    "text": "119,038 (2/3)",
+                    "text": "not runnable †",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Claude Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "107,412 (2/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "292,829",
+                    "flag": null
+                  },
+                  {
+                    "text": "56,911 (2/3)",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Kilo Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "198,638",
+                    "flag": null
+                  },
+                  {
+                    "text": "177,798",
+                    "flag": null
+                  },
+                  {
+                    "text": "76,062 (2/3)",
                     "flag": null
                   }
                 ]
@@ -652,55 +656,19 @@
                 ],
                 [
                   {
-                    "text": "Codex",
+                    "text": "Hermes Agent",
                     "flag": null
                   },
                   {
-                    "text": "113,735",
+                    "text": "39,641 (2/3)",
                     "flag": null
                   },
                   {
-                    "text": "137,189",
+                    "text": "75,079",
                     "flag": null
                   },
                   {
-                    "text": "not runnable †",
-                    "flag": null
-                  }
-                ],
-                [
-                  {
-                    "text": "Kilo Code",
-                    "flag": null
-                  },
-                  {
-                    "text": "136,379",
-                    "flag": null
-                  },
-                  {
-                    "text": "222,215",
-                    "flag": null
-                  },
-                  {
-                    "text": "102,758",
-                    "flag": null
-                  }
-                ],
-                [
-                  {
-                    "text": "Claude Code",
-                    "flag": null
-                  },
-                  {
-                    "text": "153,246",
-                    "flag": null
-                  },
-                  {
-                    "text": "203,514",
-                    "flag": null
-                  },
-                  {
-                    "text": "74,256",
+                    "text": "106,660",
                     "flag": null
                   }
                 ],
@@ -724,19 +692,55 @@
                 ],
                 [
                   {
-                    "text": "Hermes Agent",
+                    "text": "Codex",
                     "flag": null
                   },
                   {
-                    "text": "39,641 (2/3)",
+                    "text": "113,735",
                     "flag": null
                   },
                   {
-                    "text": "75,079",
+                    "text": "137,189",
                     "flag": null
                   },
                   {
-                    "text": "106,660",
+                    "text": "not runnable †",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Claude Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "153,246",
+                    "flag": null
+                  },
+                  {
+                    "text": "203,514",
+                    "flag": null
+                  },
+                  {
+                    "text": "74,256",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Kilo Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "136,379",
+                    "flag": null
+                  },
+                  {
+                    "text": "222,215",
+                    "flag": null
+                  },
+                  {
+                    "text": "102,758",
                     "flag": null
                   }
                 ]
