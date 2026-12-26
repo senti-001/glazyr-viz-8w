@@ -1,0 +1,1232 @@
+{
+  "generator": "scripts/build-lab-boards.mjs",
+  "labRepoUrl": "https://github.com/mcpmessenger/glazyr-lab",
+  "framing": {
+    "file": "scoring/SCORING.md",
+    "sha256": "ad186b1c1de7ccc53736007b58ecc78c4fb104990a4ea299f27a356cf6bba953",
+    "url": "https://github.com/mcpmessenger/glazyr-lab/blob/main/scoring/SCORING.md",
+    "paragraphs": [
+      "**Tokens per correctly completed task.** A run that gives the wrong answer scores zero for that cell, no matter how cheap it was.",
+      "**Median of 3.** Run each fixture 3 times per harness/stack cell. Report the median, and keep all three raw totals."
+    ]
+  },
+  "boards": [
+    {
+      "id": "board-1",
+      "kicker": "Board #1",
+      "context": null,
+      "file": "results/board-1.md",
+      "url": "https://github.com/mcpmessenger/glazyr-lab/blob/main/results/board-1.md",
+      "sha256": "86b9a14b326e04c218ad4f741d9b2bc2d22fcbf56e408f4e3d790f100b3adad6",
+      "missing": false,
+      "title": "Board #1 — the OpenRouter top 10, four fixtures, three stacks",
+      "disclosure": [
+        {
+          "label": "Fixture version",
+          "value": "v1 (A: Hacker News top story, B: Wikipedia best-selling games, C: MDN Array.prototype.at, D: httpbin order form)",
+          "raw": "Fixture version: v1 (A: Hacker News top story, B: Wikipedia best-selling games, C: MDN Array.prototype.at, D: httpbin order form)"
+        },
+        {
+          "label": "Date",
+          "value": "Dec 26, 2026",
+          "raw": "Date: Dec 26, 2026"
+        },
+        {
+          "label": "Driver model",
+          "value": "DeepSeek V4 Flash (`deepseek/deepseek-v4-flash`) via OpenRouter for every cell",
+          "raw": "Driver model: DeepSeek V4 Flash (`deepseek/deepseek-v4-flash`) via OpenRouter for every cell"
+        },
+        {
+          "label": "Metering",
+          "value": "OpenRouter key/router record (usage deltas reconciled to the key record; harness event-stream usage cross-checked) — never the harness's own cost estimate",
+          "raw": "Metering: OpenRouter key/router record (usage deltas reconciled to the key record; harness event-stream usage cross-checked) — never the harness's own cost estimate"
+        },
+        {
+          "label": "Runs",
+          "value": "median of 3 per cell; medians are over correct runs only; pass counts shown where < 3/3",
+          "raw": "Runs: median of 3 per cell; medians are over correct runs only; pass counts shown where < 3/3"
+        },
+        {
+          "label": "Stacks",
+          "value": "Glazyr 0.4.0 (MCP), Playwright MCP 0.0.88, native (built-in tools only, per-harness definition)",
+          "raw": "Stacks: Glazyr 0.4.0 (MCP), Playwright MCP 0.0.88, native (built-in tools only, per-harness definition)"
+        },
+        {
+          "label": "Total OpenRouter spend for the board",
+          "value": "$0.75 (204 runs); $0.84 including the wiring smoke",
+          "raw": "Total OpenRouter spend for the board: $0.75 (204 runs); $0.84 including the wiring smoke"
+        }
+      ],
+      "preamble": [],
+      "sections": [
+        {
+          "heading": "Roster disclosure",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Roster = OpenRouter Apps & Agents top 10, snapshotted 2026-12-26T08:19–08:21Z from the rankings page (usage data through Dec 25, 2026), cross-checked against the rankings API day array. Pure rank, no exclusions."
+            },
+            {
+              "type": "table",
+              "header": [
+                "Rank",
+                "App (24h tokens)",
+                "Benched?"
+              ],
+              "align": [
+                "right",
+                "left",
+                "left"
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "1",
+                    "flag": null
+                  },
+                  {
+                    "text": "Hermes Agent (1.76T)",
+                    "flag": null
+                  },
+                  {
+                    "text": "yes",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "2",
+                    "flag": null
+                  },
+                  {
+                    "text": "pi (1.62T)",
+                    "flag": null
+                  },
+                  {
+                    "text": "yes",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "3",
+                    "flag": null
+                  },
+                  {
+                    "text": "Claude Code (1.44T)",
+                    "flag": null
+                  },
+                  {
+                    "text": "yes",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "4",
+                    "flag": null
+                  },
+                  {
+                    "text": "Codex (813B)",
+                    "flag": null
+                  },
+                  {
+                    "text": "yes",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "5",
+                    "flag": null
+                  },
+                  {
+                    "text": "Kilo Code (764B)",
+                    "flag": null
+                  },
+                  {
+                    "text": "yes",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "6",
+                    "flag": null
+                  },
+                  {
+                    "text": "DeepSeek Harness (514B)",
+                    "flag": null
+                  },
+                  {
+                    "text": "no — no adapter in the rig",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "7",
+                    "flag": null
+                  },
+                  {
+                    "text": "Strix (428B)",
+                    "flag": null
+                  },
+                  {
+                    "text": "no — no adapter in the rig",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "8",
+                    "flag": null
+                  },
+                  {
+                    "text": "omp (255B)",
+                    "flag": null
+                  },
+                  {
+                    "text": "no — no adapter in the rig",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "9",
+                    "flag": null
+                  },
+                  {
+                    "text": "OpenClaw (240B)",
+                    "flag": null
+                  },
+                  {
+                    "text": "yes",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "10",
+                    "flag": null
+                  },
+                  {
+                    "text": "Perplexity AI (206B)",
+                    "flag": null
+                  },
+                  {
+                    "text": "no — hosted product, no local harness adapter",
+                    "flag": null
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Medians, tokens per correctly completed task",
+          "blocks": [
+            {
+              "type": "subheading",
+              "text": "Fixture A — Hacker News top story"
+            },
+            {
+              "type": "table",
+              "header": [
+                "Harness",
+                "Glazyr 0.4.0",
+                "Playwright MCP",
+                "Native"
+              ],
+              "align": [
+                "left",
+                "right",
+                "right",
+                "right"
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Pi",
+                    "flag": null
+                  },
+                  {
+                    "text": "39,758",
+                    "flag": null
+                  },
+                  {
+                    "text": "88,926",
+                    "flag": null
+                  },
+                  {
+                    "text": "302,894",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Codex",
+                    "flag": null
+                  },
+                  {
+                    "text": "90,900",
+                    "flag": null
+                  },
+                  {
+                    "text": "81,451",
+                    "flag": null
+                  },
+                  {
+                    "text": "not runnable †",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Kilo Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "147,396",
+                    "flag": null
+                  },
+                  {
+                    "text": "362,046 (2/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "138,202",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Claude Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "103,327",
+                    "flag": null
+                  },
+                  {
+                    "text": "264,075",
+                    "flag": null
+                  },
+                  {
+                    "text": "56,271 (1/3)",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "OpenClaw",
+                    "flag": null
+                  },
+                  {
+                    "text": "48,704",
+                    "flag": null
+                  },
+                  {
+                    "text": "83,142",
+                    "flag": null
+                  },
+                  {
+                    "text": "74,385",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Hermes Agent",
+                    "flag": null
+                  },
+                  {
+                    "text": "65,226",
+                    "flag": null
+                  },
+                  {
+                    "text": "324,796 (1/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "54,756",
+                    "flag": null
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Fixture B — best-selling video games"
+            },
+            {
+              "type": "table",
+              "header": [
+                "Harness",
+                "Glazyr 0.4.0",
+                "Playwright MCP",
+                "Native"
+              ],
+              "align": [
+                "left",
+                "right",
+                "right",
+                "right"
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Pi",
+                    "flag": null
+                  },
+                  {
+                    "text": "20,610",
+                    "flag": null
+                  },
+                  {
+                    "text": "73,312",
+                    "flag": null
+                  },
+                  {
+                    "text": "103,467",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Codex",
+                    "flag": null
+                  },
+                  {
+                    "text": "41,491",
+                    "flag": null
+                  },
+                  {
+                    "text": "125,196",
+                    "flag": null
+                  },
+                  {
+                    "text": "not runnable †",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Kilo Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "37,127",
+                    "flag": null
+                  },
+                  {
+                    "text": "145,708",
+                    "flag": null
+                  },
+                  {
+                    "text": "47,367",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Claude Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "61,706",
+                    "flag": null
+                  },
+                  {
+                    "text": "149,520 (2/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "42,289",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "OpenClaw",
+                    "flag": null
+                  },
+                  {
+                    "text": "24,332",
+                    "flag": null
+                  },
+                  {
+                    "text": "83,414",
+                    "flag": null
+                  },
+                  {
+                    "text": "45,392",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Hermes Agent",
+                    "flag": null
+                  },
+                  {
+                    "text": "21,092 (2/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "321,566",
+                    "flag": null
+                  },
+                  {
+                    "text": "28,685",
+                    "flag": null
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Fixture C — MDN Array.prototype.at"
+            },
+            {
+              "type": "table",
+              "header": [
+                "Harness",
+                "Glazyr 0.4.0",
+                "Playwright MCP",
+                "Native"
+              ],
+              "align": [
+                "left",
+                "right",
+                "right",
+                "right"
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Pi",
+                    "flag": null
+                  },
+                  {
+                    "text": "33,545",
+                    "flag": null
+                  },
+                  {
+                    "text": "79,214",
+                    "flag": null
+                  },
+                  {
+                    "text": "42,255",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Codex",
+                    "flag": null
+                  },
+                  {
+                    "text": "85,567",
+                    "flag": null
+                  },
+                  {
+                    "text": "113,424",
+                    "flag": null
+                  },
+                  {
+                    "text": "not runnable †",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Kilo Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "198,638",
+                    "flag": null
+                  },
+                  {
+                    "text": "177,798",
+                    "flag": null
+                  },
+                  {
+                    "text": "76,062 (2/3)",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Claude Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "107,412 (2/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "292,829",
+                    "flag": null
+                  },
+                  {
+                    "text": "56,911 (2/3)",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "OpenClaw",
+                    "flag": null
+                  },
+                  {
+                    "text": "42,710",
+                    "flag": null
+                  },
+                  {
+                    "text": "86,378",
+                    "flag": null
+                  },
+                  {
+                    "text": "122,102",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Hermes Agent",
+                    "flag": null
+                  },
+                  {
+                    "text": "no valid runs ‡",
+                    "flag": null
+                  },
+                  {
+                    "text": "no valid runs ‡",
+                    "flag": null
+                  },
+                  {
+                    "text": "119,038 (2/3)",
+                    "flag": null
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Fixture D — httpbin order form"
+            },
+            {
+              "type": "table",
+              "header": [
+                "Harness",
+                "Glazyr 0.4.0",
+                "Playwright MCP",
+                "Native"
+              ],
+              "align": [
+                "left",
+                "right",
+                "right",
+                "right"
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Pi",
+                    "flag": null
+                  },
+                  {
+                    "text": "51,322",
+                    "flag": null
+                  },
+                  {
+                    "text": "117,134",
+                    "flag": null
+                  },
+                  {
+                    "text": "7,688",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Codex",
+                    "flag": null
+                  },
+                  {
+                    "text": "113,735",
+                    "flag": null
+                  },
+                  {
+                    "text": "137,189",
+                    "flag": null
+                  },
+                  {
+                    "text": "not runnable †",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Kilo Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "136,379",
+                    "flag": null
+                  },
+                  {
+                    "text": "222,215",
+                    "flag": null
+                  },
+                  {
+                    "text": "102,758",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Claude Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "153,246",
+                    "flag": null
+                  },
+                  {
+                    "text": "203,514",
+                    "flag": null
+                  },
+                  {
+                    "text": "74,256",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "OpenClaw",
+                    "flag": null
+                  },
+                  {
+                    "text": "81,859",
+                    "flag": null
+                  },
+                  {
+                    "text": "109,903",
+                    "flag": null
+                  },
+                  {
+                    "text": "323,545",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Hermes Agent",
+                    "flag": null
+                  },
+                  {
+                    "text": "39,641 (2/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "75,079",
+                    "flag": null
+                  },
+                  {
+                    "text": "106,660",
+                    "flag": null
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "† Codex native is not runnable through the metered route: Codex's hosted web-search tool is never served via the OpenRouter custom-provider route (pilot: 9 attempts, 3 configs, 0 tool calls), so no native Codex cell exists. Recorded as a route limitation, never as a number."
+            },
+            {
+              "type": "paragraph",
+              "text": "‡ Hermes Agent on Fixture C produced no valid run on either MCP stack: in all six runs the driver emitted text shaped like tool calls (or answered from memory) instead of invoking the tools. Invalid under the board's validity rule (an MCP-arm run must fire at least one stack tool call); the runs are in the CSV with their token counts."
+            }
+          ]
+        },
+        {
+          "heading": "Where Glazyr lost (published, per the Lab's rules)",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Codex, Fixture A: Playwright MCP 81,451 vs Glazyr 90,900 (0.90×).",
+                "Kilo Code, Fixture C: Playwright MCP 177,798 vs Glazyr 198,638 (0.90×).",
+                "Native beat Glazyr in several cells where a shell or built-in fetcher is enough (cheapest cell on the board: Pi native on Fixture D — a curl POST — at 7,688)."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Per-run tokens, tool-call counts, and pass counts for every cell: `board-1.csv`. Method, rig failures, and grading notes: `board-1-report.md`."
+            }
+          ]
+        }
+      ],
+      "flags": [],
+      "excluded": []
+    },
+    {
+      "id": "seed-board",
+      "kicker": "Seed board",
+      "context": null,
+      "file": "results/seed-board-0.4.0.md",
+      "url": "https://github.com/mcpmessenger/glazyr-lab/blob/main/results/seed-board-0.4.0.md",
+      "sha256": "c16cfaf40f2a90ed7b43f19c0089a0652880edf4a390577a3a25c0ad2622454a",
+      "missing": false,
+      "title": "Seed board — Glazyr 0.4.0 vs 0.3.9 vs Playwright MCP",
+      "disclosure": [
+        {
+          "label": "Fixture version",
+          "value": "v1 (A: HN, B: Wikipedia games table, C: MDN Array.prototype.at)",
+          "raw": "Fixture version: v1 (A: HN, B: Wikipedia games table, C: MDN Array.prototype.at)"
+        },
+        {
+          "label": "Dates",
+          "value": "Dec 20–21, 2026",
+          "raw": "Dates: Dec 20–21, 2026"
+        },
+        {
+          "label": "Driver model",
+          "value": "via OpenRouter (independent meter — not the harness's own count)",
+          "raw": "Driver model: via OpenRouter (independent meter — not the harness's own count)"
+        },
+        {
+          "label": "Runs",
+          "value": "median of 3 per cell, unless noted. Every answer correct in every run below.",
+          "raw": "Runs: median of 3 per cell, unless noted. Every answer correct in every run below."
+        },
+        {
+          "label": "Source",
+          "value": "the Dec 20–21 verification batteries for the Glazyr 0.4.0 release.",
+          "raw": "Source: the Dec 20–21 verification batteries for the Glazyr 0.4.0 release."
+        }
+      ],
+      "preamble": [],
+      "sections": [
+        {
+          "heading": "Medians, tokens per completed task",
+          "blocks": [
+            {
+              "type": "table",
+              "header": [
+                "Harness",
+                "Task",
+                "Glazyr 0.3.9",
+                "Glazyr 0.4.0",
+                "Playwright MCP"
+              ],
+              "align": [
+                "left",
+                "left",
+                "right",
+                "right",
+                "right"
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Codex",
+                    "flag": null
+                  },
+                  {
+                    "text": "A",
+                    "flag": null
+                  },
+                  {
+                    "text": "410,538",
+                    "flag": null
+                  },
+                  {
+                    "text": "82,713",
+                    "flag": null
+                  },
+                  {
+                    "text": "186,152",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Codex",
+                    "flag": null
+                  },
+                  {
+                    "text": "B",
+                    "flag": null
+                  },
+                  {
+                    "text": "1,457,742",
+                    "flag": null
+                  },
+                  {
+                    "text": "40,403",
+                    "flag": null
+                  },
+                  {
+                    "text": "107,548",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Codex",
+                    "flag": null
+                  },
+                  {
+                    "text": "C",
+                    "flag": null
+                  },
+                  {
+                    "text": "104,359",
+                    "flag": null
+                  },
+                  {
+                    "text": "158,154",
+                    "flag": {
+                      "kind": "regression",
+                      "marker": "+52%",
+                      "source": "Codex C: +52% (104,359 → 158,154)"
+                    }
+                  },
+                  {
+                    "text": "367,592",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Kilo Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "B",
+                    "flag": null
+                  },
+                  {
+                    "text": "62,139",
+                    "flag": null
+                  },
+                  {
+                    "text": "53,811",
+                    "flag": null
+                  },
+                  {
+                    "text": "—",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Kilo Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "C",
+                    "flag": null
+                  },
+                  {
+                    "text": "116,782",
+                    "flag": null
+                  },
+                  {
+                    "text": "173,469",
+                    "flag": {
+                      "kind": "regression",
+                      "marker": "+49%",
+                      "source": "Kilo Code C: +49% (116,782 → 173,469)"
+                    }
+                  },
+                  {
+                    "text": "—",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Pi",
+                    "flag": null
+                  },
+                  {
+                    "text": "A",
+                    "flag": null
+                  },
+                  {
+                    "text": "26,161",
+                    "flag": null
+                  },
+                  {
+                    "text": "32,805",
+                    "flag": {
+                      "kind": "regression",
+                      "marker": "+25%",
+                      "source": "Pi A: +25% (26,161 → 32,805)"
+                    }
+                  },
+                  {
+                    "text": "—",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Pi",
+                    "flag": null
+                  },
+                  {
+                    "text": "B",
+                    "flag": null
+                  },
+                  {
+                    "text": "25,644",
+                    "flag": null
+                  },
+                  {
+                    "text": "14,152",
+                    "flag": null
+                  },
+                  {
+                    "text": "—",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Pi",
+                    "flag": null
+                  },
+                  {
+                    "text": "C",
+                    "flag": null
+                  },
+                  {
+                    "text": "63,606",
+                    "flag": null
+                  },
+                  {
+                    "text": "59,683",
+                    "flag": null
+                  },
+                  {
+                    "text": "—",
+                    "flag": null
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Disclosed regressions (0.4.0 vs 0.3.9)",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Codex C: +52% (104,359 → 158,154)",
+                "Kilo Code C: +49% (116,782 → 173,469)",
+                "Pi A: +25% (26,161 → 32,805)"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "All three still beat Playwright MCP where a head-to-head exists (Codex C: 158,154 vs 367,592), and every answer was correct. Post-run trace analysis attributed the cost to driver step count / path length, not to a server re-read — the traces are the receipts for that claim, and reproducing or refuting it is exactly what this repo is for."
+            }
+          ]
+        }
+      ],
+      "flags": [
+        {
+          "harness": "Codex",
+          "task": "C",
+          "column": "Glazyr 0.4.0",
+          "value": "158,154",
+          "previous": "104,359",
+          "delta": "+52%",
+          "source": "Codex C: +52% (104,359 → 158,154)"
+        },
+        {
+          "harness": "Kilo Code",
+          "task": "C",
+          "column": "Glazyr 0.4.0",
+          "value": "173,469",
+          "previous": "116,782",
+          "delta": "+49%",
+          "source": "Kilo Code C: +49% (116,782 → 173,469)"
+        },
+        {
+          "harness": "Pi",
+          "task": "A",
+          "column": "Glazyr 0.4.0",
+          "value": "32,805",
+          "previous": "26,161",
+          "delta": "+25%",
+          "source": "Pi A: +25% (26,161 → 32,805)"
+        }
+      ],
+      "excluded": [
+        {
+          "heading": "Separate study — cleared Mieruka totals (do not mix with the board above)",
+          "reason": "Different pin and protocol; the file itself says not to mix it with the board. Not part of the PRD's launch content."
+        }
+      ]
+    },
+    {
+      "id": "fixture-d",
+      "kicker": "Fixture D seed cells",
+      "context": null,
+      "file": "results/seed-cells-fixture-d.md",
+      "url": "https://github.com/mcpmessenger/glazyr-lab/blob/main/results/seed-cells-fixture-d.md",
+      "sha256": "4473fd5c79eb7a5014a39b76ce7aa1c400e3535802ddb69f900f9e7447edfc9d",
+      "missing": false,
+      "title": "Seed cells — Fixture D (the form)",
+      "disclosure": [
+        {
+          "label": "Date",
+          "value": "December 22, 2026",
+          "raw": "Date: December 22, 2026"
+        },
+        {
+          "label": "Stack",
+          "value": "Glazyr 0.4.0 (all three harnesses)",
+          "raw": "Stack: Glazyr 0.4.0 (all three harnesses)"
+        },
+        {
+          "label": "Driver model",
+          "value": "claude-sonnet-5 via OpenRouter (all cells)",
+          "raw": "Driver model: claude-sonnet-5 via OpenRouter (all cells)"
+        },
+        {
+          "label": "Fixture",
+          "value": "v1, task D (httpbin order form)",
+          "raw": "Fixture: v1, task D (httpbin order form)"
+        },
+        {
+          "label": "Rig",
+          "value": "the working lab that produced the seed board",
+          "raw": "Rig: the working lab that produced the seed board"
+        },
+        {
+          "label": "Result",
+          "value": "9 of 9 runs correct — every confirmation echo matched the key exactly (customer name, telephone, email, size, both toppings, delivery instructions)",
+          "raw": "Result: 9 of 9 runs correct — every confirmation echo matched the key exactly (customer name, telephone, email, size, both toppings, delivery instructions)"
+        }
+      ],
+      "preamble": [
+        {
+          "type": "paragraph",
+          "text": "Run December 22, 2026, after the seed board. The seed board carries fixtures A/B/C only; these cells seed fixture D ahead of the first roster board. Same rig, same rules: median of 3 runs, tokens metered from the driver model's router record, correctness graded against the fixture's locked key — for D, the httpbin confirmation echo, which must match the prompt's values field for field."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Cells",
+          "blocks": [
+            {
+              "type": "table",
+              "header": [
+                "Harness",
+                "Runs (tokens)",
+                "Median",
+                "Tool calls",
+                "Correct"
+              ],
+              "align": [
+                "left",
+                "left",
+                "left",
+                "left",
+                "left"
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Pi",
+                    "flag": null
+                  },
+                  {
+                    "text": "41,853 · 41,720 · 50,527",
+                    "flag": null
+                  },
+                  {
+                    "text": "**41,853**",
+                    "flag": null
+                  },
+                  {
+                    "text": "7–8",
+                    "flag": null
+                  },
+                  {
+                    "text": "3/3",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Codex",
+                    "flag": null
+                  },
+                  {
+                    "text": "228,613 · 183,423 · 228,836",
+                    "flag": null
+                  },
+                  {
+                    "text": "**228,613**",
+                    "flag": null
+                  },
+                  {
+                    "text": "12",
+                    "flag": null
+                  },
+                  {
+                    "text": "3/3",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Kilo Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "292,606 · 292,689 · 292,602",
+                    "flag": null
+                  },
+                  {
+                    "text": "**292,606**",
+                    "flag": null
+                  },
+                  {
+                    "text": "10",
+                    "flag": null
+                  },
+                  {
+                    "text": "3/3",
+                    "flag": null
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What D showed on its first outing",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The reading fixtures mostly measure how a stack handles page weight. D measures interaction — and it separated the drivers harder than any reading fixture did. The same six-field form cost Pi about 42K tokens and Kilo about 293K, a 7× spread between harnesses on the *same* browser stack, with every answer correct. Per-step page state is the cost driver here, and how much of it a driver pulls per step is a habit, not a stack property — the Lab's standing lesson, confirmed on a new axis."
+            }
+          ]
+        }
+      ],
+      "flags": [],
+      "excluded": []
+    }
+  ]
+}

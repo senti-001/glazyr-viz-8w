@@ -12,6 +12,7 @@ const footerLinks = [
       { label: "MCP Registry", href: "https://registry.modelcontextprotocol.io" },
       { label: "Mieruka (benchmarks)", href: "https://mieruka-online.vercel.app" },
       { label: "Engineering log", href: "/log" },
+      { label: "Lab boards", href: "/lab" },
     ],
   },
   {
