@@ -59,10 +59,9 @@ type LabData = {
 
 const data = labData as unknown as LabData
 
-// Lab Verified booking link. Swap this one line for the Stripe payment link
-// when it is created (product "Glazyr Lab Verified Run"). Until then it points
-// at the offer section in the Lab repo README.
-const LAB_VERIFIED_PAYMENT_LINK = "https://github.com/mcpmessenger/glazyr-lab#lab-verified"
+// Lab Verified booking link: Stripe payment link for the founding price
+// (product "Glazyr Lab Verified Run", $299 founding / $499 standard).
+const LAB_VERIFIED_PAYMENT_LINK = "https://buy.stripe.com/bJe5kw8N76EOcLg47y7Vm03"
 
 // ---- tiny inline-markdown renderer (bold, italic, code — as used in results/) --
 
