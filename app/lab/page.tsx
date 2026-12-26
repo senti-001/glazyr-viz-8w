@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import type { ReactNode } from "react"
 import Link from "next/link"
-import { ArrowLeft, FlaskConical, Github } from "lucide-react"
+import { ArrowLeft, BadgeCheck, FlaskConical, Github } from "lucide-react"
 import { Navbar } from "@/components/glazyr/navbar"
 import { Footer } from "@/components/glazyr/footer"
 import labData from "@/data/lab-boards.json"
@@ -58,6 +58,11 @@ type LabData = {
 }
 
 const data = labData as unknown as LabData
+
+// Lab Verified booking link. Swap this one line for the Stripe payment link
+// when it is created (product "Glazyr Lab Verified Run"). Until then it points
+// at the offer section in the Lab repo README.
+const LAB_VERIFIED_PAYMENT_LINK = "https://github.com/mcpmessenger/glazyr-lab#lab-verified"
 
 // ---- tiny inline-markdown renderer (bold, italic, code — as used in results/) --
 
@@ -357,6 +362,51 @@ export default function LabBoardsPage() {
               </a>
             </p>
           </div>
+
+          {/* Lab Verified — the Lab's paid run product */}
+          <section id="lab-verified" className="slb-panel p-4 sm:p-6 border border-primary/20 bg-primary/5 mb-16 scroll-mt-28">
+            <div className="inline-flex items-center gap-2 border border-primary/20 bg-background/60 px-3 py-1 mb-4">
+              <BadgeCheck className="w-3.5 h-3.5 text-primary" />
+              <span className="slb-label text-primary text-xs">Lab Verified</span>
+            </div>
+            <h2 className="slb-header text-2xl sm:text-3xl tracking-tight mb-3 text-foreground">
+              Get your stack on the board — <span className="text-primary">verified</span>
+            </h2>
+            <div className="space-y-3 text-sm sm:text-base text-muted-foreground leading-relaxed max-w-3xl">
+              <p>
+                Lab Verified runs <strong className="text-foreground">your</strong> harness or browser stack — your
+                version, your config — on the Lab&apos;s frozen fixtures, under the identical method as the boards
+                below: median of 3 runs per cell, tokens metered from the OpenRouter router record, graded against the
+                locked keys.
+              </p>
+              <p>
+                You get your cell row published on the next board, marked Lab Verified with the run date and version,
+                plus the full per-run CSV and a verification receipt (method, metering source, ground-truth snapshots,
+                any invalid or rig-failure annotations).
+              </p>
+            </div>
+            <div className="mt-5 flex flex-wrap items-baseline gap-x-6 gap-y-2">
+              <p className="font-mono text-sm sm:text-base">
+                <span className="font-bold text-foreground">$299</span>{" "}
+                <span className="text-muted-foreground">founding price — first two runs, then $499 · 5 business days</span>
+              </p>
+            </div>
+            <p className="mt-3 text-xs sm:text-sm text-muted-foreground">
+              Results publish as measured — good or bad. A rig failure is labeled a rig failure, never a score. You
+              see your data before it posts and may withdraw, but not edit it.
+            </p>
+            <div className="mt-5">
+              <a
+                href={LAB_VERIFIED_PAYMENT_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-5 py-2.5 text-sm font-semibold hover:bg-primary/90 transition-colors"
+              >
+                <BadgeCheck className="h-4 w-4 shrink-0" />
+                Book a Lab Verified run
+              </a>
+            </div>
+          </section>
 
           {/* Boards */}
           <div className="space-y-20">
