@@ -59,9 +59,9 @@ type LabData = {
 
 const data = labData as unknown as LabData
 
-// Lab Verified booking link: Stripe payment link for the founding price
-// (product "Glazyr Lab Verified Run", $299 founding / $499 standard).
-const LAB_VERIFIED_PAYMENT_LINK = "https://buy.stripe.com/bJe5kw8N76EOcLg47y7Vm03"
+// Lab Verified intake: Typeform first — the Stripe payment link
+// (product "Glazyr Lab Verified Run", $299 founding / $499 standard) goes out by email after review.
+const LAB_VERIFIED_INTAKE_LINK = "https://form.typeform.com/to/nxDPGhja"
 
 // ---- tiny inline-markdown renderer (bold, italic, code — as used in results/) --
 
@@ -396,13 +396,13 @@ export default function LabBoardsPage() {
             </p>
             <div className="mt-5">
               <a
-                href={LAB_VERIFIED_PAYMENT_LINK}
+                href={LAB_VERIFIED_INTAKE_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-5 py-2.5 text-sm font-semibold hover:bg-primary/90 transition-colors"
               >
                 <BadgeCheck className="h-4 w-4 shrink-0" />
-                Book a Lab Verified run
+                Start with the intake
               </a>
             </div>
           </section>
