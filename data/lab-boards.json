@@ -778,6 +778,546 @@
       "excluded": []
     },
     {
+      "id": "v2-addendum",
+      "kicker": "v2 addendum",
+      "context": null,
+      "file": "results/v2-addendum.md",
+      "url": "https://github.com/mcpmessenger/glazyr-lab/blob/main/results/v2-addendum.md",
+      "sha256": "ade0a3eea22358615665bf2841f668d3ff5ad6b0e688b95f031d63daa0e0db18",
+      "missing": false,
+      "title": "v2 addendum — Fixture E (the messy site), Fixture I (controlled arm), and the reachability probe",
+      "disclosure": [
+        {
+          "label": "Fixture version",
+          "value": "v2 (E: Pinch of Yum recipe page; I: the-internet.herokuapp.com controlled arm, a practice site)",
+          "raw": "Fixture version: v2 (E: Pinch of Yum recipe page; I: the-internet.herokuapp.com controlled arm, a practice site)"
+        },
+        {
+          "label": "Date",
+          "value": "Dec 26, 2026",
+          "raw": "Date: Dec 26, 2026"
+        },
+        {
+          "label": "Driver model",
+          "value": "DeepSeek V4 Flash (`deepseek/deepseek-v4-flash`) via OpenRouter for every cell",
+          "raw": "Driver model: DeepSeek V4 Flash (`deepseek/deepseek-v4-flash`) via OpenRouter for every cell"
+        },
+        {
+          "label": "Metering",
+          "value": "OpenRouter key/router record (usage deltas reconciled to the key record; harness event-stream usage cross-checked) — never the harness's own cost estimate",
+          "raw": "Metering: OpenRouter key/router record (usage deltas reconciled to the key record; harness event-stream usage cross-checked) — never the harness's own cost estimate"
+        },
+        {
+          "label": "Runs",
+          "value": "median of 3 per cell; medians are over correct runs only; pass counts shown where < 3/3",
+          "raw": "Runs: median of 3 per cell; medians are over correct runs only; pass counts shown where < 3/3"
+        },
+        {
+          "label": "Stacks",
+          "value": "Glazyr 0.4.0 (MCP), Playwright MCP 0.0.88, native (built-in tools only, per-harness definition)",
+          "raw": "Stacks: Glazyr 0.4.0 (MCP), Playwright MCP 0.0.88, native (built-in tools only, per-harness definition)"
+        },
+        {
+          "label": "Harnesses",
+          "value": "Board #1's six adapters (Pi, Codex, Kilo Code, Claude Code, OpenClaw, Hermes Agent)",
+          "raw": "Harnesses: Board #1's six adapters (Pi, Codex, Kilo Code, Claude Code, OpenClaw, Hermes Agent)"
+        },
+        {
+          "label": "Total OpenRouter spend for v2",
+          "value": "$0.85 (101 runs, 27,654,468 tokens)",
+          "raw": "Total OpenRouter spend for v2: $0.85 (101 runs, 27,654,468 tokens)"
+        },
+        {
+          "label": "Fixture E key",
+          "value": "frozen before the runs; post-run bracketing snapshot byte-identical — the key held",
+          "raw": "Fixture E key: frozen before the runs; post-run bracketing snapshot byte-identical — the key held"
+        },
+        {
+          "label": "Reachability probe",
+          "value": "single machine, single IP, point in time (Dec 26, 2026) — reachability only, never merged into token scores",
+          "raw": "Reachability probe: single machine, single IP, point in time (Dec 26, 2026) — reachability only, never merged into token scores"
+        }
+      ],
+      "preamble": [],
+      "sections": [
+        {
+          "heading": "Fixture E — Pinch of Yum recipe page",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A real messy page: consent machinery, ad stack, popups, and the recipe card (9 ingredients, total time, servings) buried under a long scroll. Key frozen before the runs and verified byte-identical after them."
+            },
+            {
+              "type": "table",
+              "header": [
+                "Harness",
+                "Glazyr 0.4.0",
+                "Playwright MCP",
+                "Native"
+              ],
+              "align": [
+                "left",
+                "right",
+                "right",
+                "right"
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Pi",
+                    "flag": null
+                  },
+                  {
+                    "text": "44,504",
+                    "flag": null
+                  },
+                  {
+                    "text": "322,637",
+                    "flag": null
+                  },
+                  {
+                    "text": "158,559",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Hermes Agent",
+                    "flag": null
+                  },
+                  {
+                    "text": "85,281",
+                    "flag": null
+                  },
+                  {
+                    "text": "202,552.5 (2/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "74,393",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "OpenClaw",
+                    "flag": null
+                  },
+                  {
+                    "text": "76,296",
+                    "flag": null
+                  },
+                  {
+                    "text": "132,180",
+                    "flag": null
+                  },
+                  {
+                    "text": "68,981",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Codex",
+                    "flag": null
+                  },
+                  {
+                    "text": "cell failed †",
+                    "flag": null
+                  },
+                  {
+                    "text": "247,055",
+                    "flag": null
+                  },
+                  {
+                    "text": "not runnable ‡",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Claude Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "125,766",
+                    "flag": null
+                  },
+                  {
+                    "text": "175,903 (2/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "42,293",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Kilo Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "119,578",
+                    "flag": null
+                  },
+                  {
+                    "text": "74,429",
+                    "flag": null
+                  },
+                  {
+                    "text": "39,526",
+                    "flag": null
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Fixture I — the-internet.herokuapp.com (controlled arm)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A practice site, labeled as one: an entry-ad modal to close and report, then a dynamic-loading page whose revealed text must be reported after the load finishes. This arm isolates popup and dynamic-load handling; it does not claim to be a real messy site."
+            },
+            {
+              "type": "table",
+              "header": [
+                "Harness",
+                "Glazyr 0.4.0",
+                "Playwright MCP",
+                "Native"
+              ],
+              "align": [
+                "left",
+                "right",
+                "right",
+                "right"
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Pi",
+                    "flag": null
+                  },
+                  {
+                    "text": "82,264",
+                    "flag": null
+                  },
+                  {
+                    "text": "113,731",
+                    "flag": null
+                  },
+                  {
+                    "text": "53,822",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Hermes Agent",
+                    "flag": null
+                  },
+                  {
+                    "text": "97,144 (1/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "81,975.5 (2/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "16,839",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "OpenClaw",
+                    "flag": null
+                  },
+                  {
+                    "text": "455,317.5 (2/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "200,419",
+                    "flag": null
+                  },
+                  {
+                    "text": "189,386",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Codex",
+                    "flag": null
+                  },
+                  {
+                    "text": "615,043.5 (2/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "99,923",
+                    "flag": null
+                  },
+                  {
+                    "text": "not runnable ‡",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Claude Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "259,322 (1/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "195,122",
+                    "flag": null
+                  },
+                  {
+                    "text": "114,981 (2/3)",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "Kilo Code",
+                    "flag": null
+                  },
+                  {
+                    "text": "487,306 (2/3)",
+                    "flag": null
+                  },
+                  {
+                    "text": "218,774",
+                    "flag": null
+                  },
+                  {
+                    "text": "no valid runs §",
+                    "flag": null
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Reachability probe — Cloudflare-fronted pages",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "From one machine on one IP, each stack attempted each page once: GOT THE PAGE means it was served the real page; GOT THE WALL means it was served a Cloudflare interstitial/challenge or the site's own block page. No CAPTCHA solving, no evasion techniques, no fingerprint spoofing, no proxy rotation — a stack passed only by being served the page as it presents itself. All eight sites were verified Cloudflare-fronted at snapshot time via response headers. The plain HTTP fetch column is a labeled reference, not a harness. Per-cell evidence (final URL, page title, artifact hash) is in the run record."
+            },
+            {
+              "type": "table",
+              "header": [
+                "Site",
+                "Glazyr 0.4.0",
+                "Playwright MCP",
+                "Plain HTTP fetch (reference)"
+              ],
+              "align": [
+                "left",
+                "left",
+                "left",
+                "left"
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "cloudflare.com — Learning Center",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE WALL",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "discord.com",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "medium.com",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE WALL",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "udemy.com",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE WALL",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE WALL",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "canva.com",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE WALL",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE ¶",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "itch.io",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "indeed.com",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE WALL",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE WALL ‖",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE WALL",
+                    "flag": null
+                  }
+                ],
+                [
+                  {
+                    "text": "openai.com",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE WALL",
+                    "flag": null
+                  },
+                  {
+                    "text": "GOT THE PAGE",
+                    "flag": null
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Where Glazyr lost (published, per the Lab's rules)",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Kilo Code, Fixture E: Playwright MCP 74,429 vs Glazyr 119,578 (0.62×) — a clean loss on the real messy page.",
+                "Fixture I, five of six harnesses: Codex (99,923 vs 615,043.5), Kilo Code (218,774 vs 487,306), OpenClaw (200,419 vs 455,317.5), Claude Code (195,122 vs 259,322), Hermes Agent (81,975.5 vs 97,144). On the controlled modal/dynamic-load arm, Playwright MCP was cheaper almost everywhere; Glazyr-driven sessions looped on the modal state, with repeated runaway runs.",
+                "Reachability cuts the other way and is reported separately, never as tokens: Glazyr was served 7 of 8 pages, Playwright MCP 2 of 8."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Notes",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "† Codex × Fixture E × Glazyr — cell failed: two runs hit the runaway guard (0 tokens recorded at the tool-call ceiling; 2,931,816 tokens) and the third was not attempted under the two-runaway rule. A failed cell, not a result; no median exists.",
+                "‡ Codex native is not runnable through the metered route: Codex's hosted web-search tool is never served via the OpenRouter custom-provider route (Board #1 precedent). Recorded as a route limitation, never as a number.",
+                "§ Kilo Code × Fixture I × native: two runs had no built-in browsing evidence; the one valid run (1,756,210 tokens) answered wrong.",
+                "¶ Canva served the plain fetcher a degraded \"Unsupported client\" page — served, but not the real landing experience; counted as GOT THE PAGE with this note.",
+                "‖ Correction, disclosed: the probe's automated judge first marked indeed.com × Playwright MCP \"GOT THE PAGE\" (the block page's title matched no wall string). The recorded evidence is an HTTP 403 block page, not the real page; the cell is published as GOT THE WALL. The raw judge output is preserved in the run record.",
+                "Invalid runs are preserved with their token counts in `results/v2.csv`: runaways (Claude Code × I × Glazyr ×2, OpenClaw × I × Glazyr ×1) and Hermes' pseudo-tool-call runs (E × Playwright ×1, I × Glazyr ×1, I × Playwright ×1).",
+                "Deviation disclosed: the v2 plan asked for Fixture E stability snapshots 24 hours apart; the run was authorized and executed the same day, so the freeze rests on bracketing snapshots around the run session (≈3.8 hours apart, byte-identical). The verdict standard — any key drift invalidates the fixture — was applied unchanged.",
+                "The messy-site question that prompted Fixture E came from Eugene Kadzin (Facebook, Vibe Coding group), asked the day Board #1 posted. Credit recorded in `fixtures/FIXTURE-E.md`."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Per-run tokens, tool-call counts, and pass counts for every cell: `results/v2.csv`. Method, rig failures, and grading notes: `results/v2-report.md`. Fixture definition and frozen key: `fixtures/FIXTURE-E.md`."
+            }
+          ]
+        }
+      ],
+      "flags": [],
+      "excluded": []
+    },
+    {
       "id": "seed-board",
       "kicker": "Seed board",
       "context": null,

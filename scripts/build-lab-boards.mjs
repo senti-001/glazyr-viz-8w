@@ -59,6 +59,12 @@ const BOARDS = [
     context: null,
   },
   {
+    id: "v2-addendum",
+    file: "results/v2-addendum.md",
+    kicker: "v2 addendum",
+    context: null,
+  },
+  {
     id: "seed-board",
     file: "results/seed-board-0.4.0.md",
     kicker: "Seed board",
